@@ -1,0 +1,18 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# OS clutter
+.DS_Store
+._*
+
+# Runtime recordings & snapshots (keep curated assets in media/ and calibrations in outputs/)
+outputs/recordings/
+outputs/sync_snapshots/
+outputs/elp_snapshots/
+outputs/*_audit.png
+outputs/*_preview.png

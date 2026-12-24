@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-20 20:16:45",
+  "home_pan_mod360": 283.96,
+  "home_tilt_mod360": 262.33,
+  "tilt_min_deg": -18.37,
+  "tilt_max_deg": 15.81,
+  "rest_tilt_deg": null,
+  "pan_min_deg": -58.96,
+  "pan_max_deg": 58.24,
+  "cam_to_barrel_dz_m": 0.0745
+}

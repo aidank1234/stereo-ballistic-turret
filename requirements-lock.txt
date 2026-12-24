@@ -1,0 +1,11 @@
+# Tested reference environment versions (Python 3.13, macOS arm64)
+# For headless Linux / CI environments, swap `opencv-python` for `opencv-python-headless`.
+numpy==2.5.5
+scipy==1.18.1
+opencv-python==5.1.0.95
+pyserial==3.5
+python-can==4.6.1
+matplotlib==3.11.2
+pytest==9.2.0
+trimesh==5.2.2
+manifold3d==3.5.5

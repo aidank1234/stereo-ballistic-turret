@@ -1,0 +1,12 @@
+# Core vision, estimation, control & testing
+numpy>=1.26
+scipy>=1.11
+opencv-python>=4.9
+pyserial>=3.5
+python-can>=4.3
+matplotlib>=3.8
+pytest>=8.0
+
+# Parametric CAD STL generation (optional — only needed to regenerate STLs in cad/)
+trimesh>=4.0
+manifold3d>=2.5

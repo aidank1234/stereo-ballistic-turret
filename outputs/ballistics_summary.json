@@ -1,0 +1,39 @@
+{
+  "assumptions": {
+    "bb_mass_g": 0.3,
+    "bb_muzzle_v_m_s": 95.0,
+    "barrel_1sigma_mrad": 1.8,
+    "actuator_backlash_mrad": 1.45,
+    "total_latency_ms": 18.0,
+    "stereo_baseline_mm": 560,
+    "stereo_lens_mm": 4.0,
+    "balloon_diameter_cm": 21.0,
+    "burst_rounds": 5,
+    "rate_of_fire_rps": 30
+  },
+  "garage_optical_tracking_6_to_10m": {
+    "median_rms_mrad": 0.87,
+    "p90_rms_mrad": 1.08
+  },
+  "range_intercept_10_to_16m": {
+    "naive_vacuum_lead": {
+      "valid_trials": 226,
+      "hit_rate_pct": 0.0,
+      "median_miss_cm": 26.1,
+      "p90_miss_cm": 35.4
+    },
+    "drag_ekf_lead": {
+      "valid_trials": 224,
+      "hit_rate_pct": 92.4,
+      "median_miss_cm": 5.2,
+      "p90_miss_cm": 9.9
+    },
+    "drag_ekf_plus_tracer_wind_zero": {
+      "valid_trials": 226,
+      "hit_rate_pct": 96.9,
+      "median_miss_cm": 4.4,
+      "p90_miss_cm": 8.0
+    }
+  },
+  "plot_path": "outputs/ballistics_monte_carlo.png"
+}

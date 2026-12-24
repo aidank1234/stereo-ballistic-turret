@@ -1,0 +1,189 @@
+{
+  "mass_kg": {
+    "tilt_head_stage1_optical": 0.245,
+    "tilt_head_stage3_full": 0.7,
+    "pan_rotating_total_full": 1.897
+  },
+  "center_of_mass_m": {
+    "stage3_tilt_com_x_mm": 12.5,
+    "stage3_tilt_com_z_mm": -10.5,
+    "design_note": "Mount the HPA barrel pod shifted -12.5 mm along the cradle rail so its CoM sits directly on the Tilt motor axis (keeping gravity torque <= 0.055 N\u00b7m)."
+  },
+  "inertia_kg_m2": {
+    "J_tilt_stage1": 0.00049,
+    "J_tilt_stage3_full": 0.00544,
+    "J_pan_stage3_full": 0.01018
+  },
+  "snap_maneuver_45deg_in_220ms": {
+    "peak_accel_rad_s2": 64.9,
+    "peak_speed_deg_s": 409.1,
+    "tau_tilt_required_nm": 0.658,
+    "tau_pan_required_nm": 0.911,
+    "actuator_peak_nm": 7.0,
+    "actuator_continuous_nm": 3.5,
+    "tilt_safety_factor_vs_peak": 10.6,
+    "pan_safety_factor_vs_peak": 7.7,
+    "pass": true
+  },
+  "power_budget_24v": {
+    "peak_mech_watts": 11.2,
+    "peak_24v_current_a": 1.72,
+    "psu_model": "Mean Well LRS-350-24 (24V, 14.6A)",
+    "psu_headroom_factor": 8.5,
+    "pass": true
+  },
+  "stiffness_petg_cf_vs_aluminum": {
+    "stall_7nm_deflection_6mm_alu_mm": 0.277,
+    "stall_7nm_deflection_15mm_petgcf_mm": 0.201,
+    "normal_track_deflection_15mm_petgcf_mm": 0.019,
+    "normal_track_angular_flex_mrad": 0.21,
+    "verdict": "15mm thick ribbed PETG-CF deflects only 0.019 mm (0.21 mrad) under aggressive 65 rad/s^2 snaps\u2014essentially matching a 6mm flat 6061 aluminum plate without needing SendCutSend."
+  },
+  "components_tilt": [
+    {
+      "name": "Boresight OV9281 + 16mm M12 lens + housing",
+      "mass_kg": 0.065,
+      "x_m": 0.015,
+      "y_m": 0.0,
+      "z_m": 0.042,
+      "dims_m": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "stage": "stage1_optical"
+    },
+    {
+      "name": "PETG-CF Center Head Cradle (ribbed)",
+      "mass_kg": 0.145,
+      "x_m": 0.005,
+      "y_m": 0.0,
+      "z_m": 0.005,
+      "dims_m": [
+        0.12,
+        0.07,
+        0.065
+      ],
+      "stage": "stage1_optical"
+    },
+    {
+      "name": "Fasteners & brass inserts (head)",
+      "mass_kg": 0.035,
+      "x_m": 0.0,
+      "y_m": 0.0,
+      "z_m": 0.0,
+      "dims_m": [
+        0.06,
+        0.06,
+        0.04
+      ],
+      "stage": "stage1_optical"
+    },
+    {
+      "name": "PolarStar Jack / Wolverine Inferno HPA solenoid",
+      "mass_kg": 0.155,
+      "x_m": -0.055,
+      "y_m": 0.0,
+      "z_m": -0.015,
+      "dims_m": [
+        0.085,
+        0.032,
+        0.032
+      ],
+      "stage": "stage3_range_pod"
+    },
+    {
+      "name": "250mm 6.03mm inner barrel + hop-up chamber",
+      "mass_kg": 0.12,
+      "x_m": 0.075,
+      "y_m": 0.0,
+      "z_m": -0.015,
+      "dims_m": [
+        0.25,
+        0.022,
+        0.022
+      ],
+      "stage": "stage3_range_pod"
+    },
+    {
+      "name": "UV Tracer Muzzle Unit (Acetech Lighter S/Brighter C)",
+      "mass_kg": 0.055,
+      "x_m": 0.215,
+      "y_m": 0.0,
+      "z_m": -0.015,
+      "dims_m": [
+        0.06,
+        0.028,
+        0.028
+      ],
+      "stage": "stage3_range_pod"
+    },
+    {
+      "name": "Compact BB spring feed mag + 60x 0.30g BBs",
+      "mass_kg": 0.095,
+      "x_m": -0.025,
+      "y_m": 0.0,
+      "z_m": -0.055,
+      "dims_m": [
+        0.045,
+        0.03,
+        0.085
+      ],
+      "stage": "stage3_range_pod"
+    },
+    {
+      "name": "Flexible 4mm air hose tail + fitting",
+      "mass_kg": 0.03,
+      "x_m": -0.095,
+      "y_m": 0.0,
+      "z_m": -0.02,
+      "dims_m": [
+        0.06,
+        0.015,
+        0.015
+      ],
+      "stage": "stage3_range_pod"
+    }
+  ],
+  "components_pan_extra": [
+    {
+      "name": "Tilt Motor (MyActuator RMD-X6, conservative mass)",
+      "mass_kg": 0.59,
+      "x_m": 0.0,
+      "y_m": 0.068,
+      "z_m": 0.0,
+      "dims_m": [
+        0.08,
+        0.064,
+        0.08
+      ],
+      "stage": "stage1_optical"
+    },
+    {
+      "name": "PETG-CF Ribbed Pan-to-Tilt U-Yoke (15mm walls, from CAD)",
+      "mass_kg": 0.522,
+      "x_m": 0.0,
+      "y_m": 0.0,
+      "z_m": -0.055,
+      "dims_m": [
+        0.107,
+        0.146,
+        0.189
+      ],
+      "stage": "stage1_optical"
+    },
+    {
+      "name": "Counter-side bearing pillow block + M4 bolts",
+      "mass_kg": 0.085,
+      "x_m": 0.0,
+      "y_m": -0.068,
+      "z_m": 0.0,
+      "dims_m": [
+        0.045,
+        0.025,
+        0.045
+      ],
+      "stage": "stage1_optical"
+    }
+  ]
+}

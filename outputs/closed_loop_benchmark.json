@@ -1,0 +1,9 @@
+{
+  "frames_processed": 85,
+  "can_frames_sent": 168,
+  "pipeline_median_ms": 3.1,
+  "pipeline_p95_ms": 3.59,
+  "stereo_3d_median_err_cm": 0.42,
+  "ekf_pointing_median_mrad": 0.05,
+  "max_fps_achievable": 322.1
+}
