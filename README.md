@@ -1,5 +1,7 @@
 # Stereo Ballistic Turret
 
+### ▶ [Demo Video](https://youtube.com/shorts/a6e-jocbRBM)
+
 **Autonomous 2-axis stereo-vision tracking gimbal & ballistic intercept platform — parametric `PETG-CF` CAD, hardware-synced `60 Hz` global-shutter stereo vision, 3D drag-aware Kalman filtering, brushless CAN actuation, and electronic HPA firing.**
 
 [![CI](https://github.com/aidank1234/stereo-ballistic-turret/actions/workflows/ci.yml/badge.svg)](https://github.com/aidank1234/stereo-ballistic-turret/actions/workflows/ci.yml)
@@ -8,7 +10,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 <p align="center">
-  <img src="media/hero_demo.gif" alt="Autonomous Stereo Ballistic Turret Demo" width="480" />
+  <a href="https://youtube.com/shorts/a6e-jocbRBM">
+    <img src="media/hero_demo.gif" alt="Autonomous Stereo Ballistic Turret Demo" width="480" />
+  </a>
 </p>
 
 <p align="center">
